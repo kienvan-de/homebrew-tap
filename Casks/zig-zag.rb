@@ -1,6 +1,6 @@
 cask "zig-zag" do
-  version "2.0.3"
-  sha256 "e72f1373a9084e622e1f77698e94dbe8b047f8754293633f67c0733ad879e2fa"
+  version "2.0.4"
+  sha256 "3573e28267b692e89109be2e6a5b6186adbb59f4c2cbf41c316c88f429abb51d"
 
   url "https://github.com/kienvan-de/zig-zag/releases/download/v#{version}/zig-zag-macos-app.tar.gz"
   name "zig-zag"
