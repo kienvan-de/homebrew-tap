@@ -1,26 +1,26 @@
 class ZigZag < Formula
   desc "Blazing-fast LLM proxy with OpenAI-compatible API"
   homepage "https://github.com/kienvan-de/zig-zag"
-  version "2.0.4"
+  version "2.1.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/kienvan-de/zig-zag/releases/download/v#{version}/zig-zag-macos-aarch64.tar.gz"
-      sha256 "5915497ab83371d4773ce9eeea2c3381733cbbf6acb0847254db0d863e4fbe7d"
+      sha256 "93aaf59ea5413cc5e96a4dd1ba5d6220571c78986309ee8123b34eac06588da0"
     else
       url "https://github.com/kienvan-de/zig-zag/releases/download/v#{version}/zig-zag-macos-x86_64.tar.gz"
-      sha256 "5718b4430ea42fcf1e3be842271be6ab912b01c6c2ae478be8dd9d7055604d3a"
+      sha256 "77c4e823bfa96cd849a8e47e6424ba0bcbdd1b24abf69f3ac392d14afebf2d10"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/kienvan-de/zig-zag/releases/download/v#{version}/zig-zag-linux-aarch64.tar.gz"
-      sha256 "4da558d334c3700a3d8e5d7898dc013ce416be7e76183be3ad63e82d537c88a7"
+      sha256 "7ce3f03e51480bd70f8034733795408c9515db723cc00911fd2a37f608a7d7f1"
     else
       url "https://github.com/kienvan-de/zig-zag/releases/download/v#{version}/zig-zag-linux-x86_64.tar.gz"
-      sha256 "cebf6441564a1ac39962a69ef085ea71b0c5dae4334105603b1bfa6876d0b4d8"
+      sha256 "8e51d478f60be91e5b27eb153eaca8b235d6f3fb44c6905d25c72e1f09b689d5"
     end
   end
 
